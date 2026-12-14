@@ -21,11 +21,17 @@ from prices_counter import (
     build_invoice_dataframe,
 )
 
+
+
+#webapp of the project: Sudanese Products Recognition Using YOLOv8 and Streamlit
+
+
+
 # ---------------------------------------------------------
 # 1. File Paths
 # ---------------------------------------------------------
-LOGO_PATH = "/home/mo/Desktop/SudaneseProductsRecognitionUsingYOLO/app/aws_logo/AWS - LOGO 01 - Light Background .png"
-DUKANSCAN_LOGO_PATH = "/home/mo/Desktop/SudaneseProductsRecognitionUsingYOLO/app/dukan_scan_logo/DukanScanLogo.png"
+LOGO_PATH = "/home/mo/Desktop/SudaneseProductsRecognitionUsingYOLO/app/aws_logo/AWS_uofk_logo.png"
+DUKANSCAN_LOGO_PATH = "/home/mo/Desktop/SudaneseProductsRecognitionUsingYOLO/app/dukan_scan_logo/DukanScan_2nd_ver.png"
 PRICES_PATH = "/home/mo/Desktop/SudaneseProductsRecognitionUsingYOLO/prices_data/prices.xlsx"
 ONNX_MODEL_PATH = "/home/mo/Desktop/SudaneseProductsRecognitionUsingYOLO/model/yolo26s_sudanese_product_recognition.onnx"
 PT_MODEL_PATH = "/home/mo/Desktop/SudaneseProductsRecognitionUsingYOLO/model/best(1).pt"
