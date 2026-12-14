@@ -135,6 +135,7 @@ st.markdown(
             70% { box-shadow: 0 0 0 9px rgba(46,216,167,0); }
             100% { box-shadow: 0 0 0 0 rgba(46,216,167,0); }
         }
+        
 
         /* ---------- KPI readout strip ---------- */
         .kpi-row {
@@ -306,19 +307,19 @@ st.markdown(
             align-items: center;
             justify-content: flex-start;
             margin: 0 0 14px 0;
-            min-height: 300px;
+            min-height: 150px;
         }
         .aws-corner-brand .aws-community-logo {
-            height: 300px;
-            max-width: 720px;
+            height: 150px;
+            max-width: 360px;
             width: auto;
             padding: 0;
         }
         .dukanscan-logo {
             display: block;
             width: auto;
-            max-width: min(250px, 34vw);
-            height: 58px;
+            max-width: min(430px, 50vw);
+            height: 100px;
             object-fit: contain;
             object-position: left center;
             filter: drop-shadow(0 4px 10px rgba(0,0,0,.25));
@@ -335,8 +336,8 @@ st.markdown(
         .aws-community-logo {
             display: block;
             width: auto;
-            height: 300px;
-            max-width: 720px;
+            height: 150px;
+            max-width: 360px;
             object-fit: contain;
             background: transparent;
             padding: 0;
@@ -654,9 +655,9 @@ st.markdown(
                 max-height: 52px;
             }
             .header-brand-group { gap: 7px; }
-            .dukanscan-logo { height: 43px; max-width: 36vw; }
-            .aws-corner-brand { min-height: 220px; }
-            .aws-corner-brand .aws-community-logo { height: 220px; max-width: min(520px, 85vw); }
+            .dukanscan-logo { height: 70px; max-width: 55vw; }
+            .aws-corner-brand { min-height: 110px; }
+            .aws-corner-brand .aws-community-logo { height: 110px; max-width: min(260px, 85vw); }
             .status-pill {
                 padding: 7px 10px;
                 font-size: .68rem;
@@ -923,7 +924,7 @@ def render_header(is_live: bool):
     pill_class = "status-live" if is_live else "status-idle"
     pill_text = "LIVE SCANNING" if is_live else "CAMERA IDLE"
     aws_logo_html = (
-        f'<img class="aws-community-logo" src="data:image/png;base64,{AWS_LOGO_DATA}" alt="AWS Community Logo" style="height: 300px; max-width: 720px; width: auto; object-fit: contain; background: transparent;" />'
+        f'<img class="aws-community-logo" src="data:image/png;base64,{AWS_LOGO_DATA}" alt="AWS Community Logo" style="height: 150px; max-width: 360px; width: auto; object-fit: contain; background: transparent;" />'
         if AWS_LOGO_DATA else '<div class="aws-logo-fallback">AWS<br><small>COMMUNITY</small></div>'
     )
     dukanscan_logo_html = (
